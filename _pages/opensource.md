@@ -201,7 +201,7 @@ I work with an AI coding agent, and this contribution was built that way. The ag
 ### Status
 
 - **Pull request [#210](https://github.com/nasa/OnAIR/pull/210):** open since 24 November 2026, awaiting maintainer review. NASA requires a signed contributor agreement, which I sent the same day.
-- **Second fix (cFS/SBN adapter):** written and tested on my fork, and offered to the reporter of issue #201, who agreed with the approach and will submit that change himself.
+- **Second fix (cFS/SBN adapter):** written and tested on my fork, and offered to the reporter of issue #201, who agreed with the approach. On 30 November 2026 the reporter opened [pull request #212](https://github.com/nasa/OnAIR/pull/212) with that change, naming it "the same approach as #210" and crediting the proposal in #201. It is open and awaiting review, like #210.
 
 *Last updated 25 November 2026.*
 
