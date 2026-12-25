@@ -114,7 +114,7 @@ As with the NASA fix below, I worked with an AI coding agent (Claude Code). The 
 - **Pull request [#42874](https://github.com/jax-ml/jax/pull/42874):** open since 25 November 2026, awaiting maintainer review.
 - **Issue [#42873](https://github.com/jax-ml/jax/issues/42873):** open, linked to the pull request.
 
-*Last updated 25 November 2026.*
+*Last updated 25 December 2026.*
 
 ### Screenshots {#jax-screenshots}
 
@@ -129,7 +129,7 @@ As with the NASA fix below, I worked with an AI coding agent (Claude Code). The 
 
 ## NASA OnAIR (2026) {#nasa-onair}
 
-<span class="lab-badge">NASA OnAIR &middot; pull request open</span>
+<span class="lab-badge">NASA OnAIR &middot; pull requests open</span>
 
 **A fix for a telemetry data-loss bug in NASA's OnAIR**, the open-source platform from NASA's Goddard Space Flight Center for running AI algorithms on spacecraft telemetry. The pull request was opened on 24&nbsp;November&nbsp;2026 and is awaiting review by the maintainers. It has not been merged.
 
@@ -200,10 +200,11 @@ I work with an AI coding agent, and this contribution was built that way. The ag
 
 ### Status
 
-- **Pull request [#210](https://github.com/nasa/OnAIR/pull/210):** open since 24 November 2026, awaiting maintainer review. NASA requires a signed contributor agreement, which I sent the same day.
+- **Pull request [#210](https://github.com/nasa/OnAIR/pull/210):** open since 24 November 2026, awaiting maintainer review. NASA requires a signed contributor agreement, which I sent the same day; NASA recorded it on 11 December 2026.
 - **Second fix (cFS/SBN adapter):** written and tested on my fork, and offered to the reporter of issue #201, who agreed with the approach. On 30 November 2026 the reporter opened [pull request #212](https://github.com/nasa/OnAIR/pull/212) with that change, naming it "the same approach as #210" and crediting the proposal in #201. It is open and awaiting review, like #210.
+- **CI fix, [pull request #213](https://github.com/nasa/OnAIR/pull/213):** since 29 October 2026 OnAIR's automated tests had failed on every pull request before running, because GitHub's default Linux runner moved to Ubuntu 26.04, which has no Python 3.8 or 3.9. On 25 December 2026 I opened a fix that pins both workflows to Ubuntu 24.04 (one line each); all five Python versions pass on my fork. Open, awaiting review.
 
-*Last updated 25 November 2026.*
+*Last updated 25 December 2026.*
 
 ### Screenshots
 
