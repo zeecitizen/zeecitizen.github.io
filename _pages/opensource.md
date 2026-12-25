@@ -114,7 +114,7 @@ As with the NASA fix below, I worked with an AI coding agent (Claude Code). The 
 - **Pull request [#42874](https://github.com/jax-ml/jax/pull/42874):** open since 25 November 2026, awaiting maintainer review.
 - **Issue [#42873](https://github.com/jax-ml/jax/issues/42873):** open, linked to the pull request.
 
-*Last updated 25 December 2026.*
+*Last updated 25 November 2026.*
 
 ### Screenshots {#jax-screenshots}
 
